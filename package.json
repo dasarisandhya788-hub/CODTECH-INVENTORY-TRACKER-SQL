@@ -1,0 +1,16 @@
+{
+  "name": "codtech-inventory-tracker-sql",
+  "version": "1.0.0",
+  "description": "Full-Stack Inventory Tracker (SQL) - CODTECH Internship Project",
+  "scripts": {
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "npx concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
